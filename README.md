@@ -97,6 +97,8 @@ Superstore_DataScience_Project/
 ├── requirements.txt
 └── README.md
 
+```
+
 ## 📂 Dataset Information
 
 The project uses the **Sample Superstore** dataset, which contains retail sales transactions from a fictional superstore.
