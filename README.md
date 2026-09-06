@@ -17,25 +17,20 @@ The dashboard allows users to explore sales performance through filters, view bu
 
 ## 🏠 Home Dashboard
 
-![Home Dashboard](assets/dashboard_home.png)
-
----
-
-## 🎛 Interactive Filters
-
-![Interactive Filters](assets/dashboard_filters.png)
+![Home Dashboard](assets/Dashboard_home.png)
 
 ---
 
 ## 📊 Business Charts
 
-![Business Charts](assets/dashboard_chart1.png)
+![Business Charts](assets/Dashboard_chart1.png)
+![Business Charts](assets/Dashboard_chart2.png)
 
 ---
 
 ## 🤖 Profit Prediction
 
-![Profit Prediction](assets/model_prediction.png)
+![Profit Prediction](assets/Model_prediction.png)
 
 ---
 
